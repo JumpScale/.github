@@ -26,7 +26,6 @@ Onze geloofwaardigheid komt niet uit een pitch, maar uit eigen bedrijven die dra
 |----------|-----------|
 | **[ibgids.nl](https://ibgids.nl)** | Cybersecurity-vergelijkingsplatform — 750+ bedrijven, matching binnen 24 uur |
 | **[certificeerwijzer.nl](https://certificeerwijzer.nl)** | ISO-certificering matchmaker — 50+ certificeerders, offerte binnen 48 uur |
-| **DigiNoot** | Websites en marketing voor MKB, geautomatiseerd met AI |
 
 Wat hier draait, bouwen we daarna samen met jou.
 
